@@ -1,5 +1,5 @@
 {
-  "synced_at": "2026-12-31T13:32:23.585606+00:00",
+  "synced_at": "2027-01-01T14:00:21.257403+00:00",
   "athlete": {
     "measurement": "meters",
     "weight_kg": null,
@@ -13,10 +13,10 @@
       "elevation_m": 315
     },
     "ytd_run": {
-      "count": 9,
-      "distance_km": 51.7,
-      "moving_time_sec": 19857.0,
-      "elevation_m": 315
+      "count": 0,
+      "distance_km": 0.0,
+      "moving_time_sec": 0,
+      "elevation_m": 0
     },
     "recent_run": {
       "count": 0,
